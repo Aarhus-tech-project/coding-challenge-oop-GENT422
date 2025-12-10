@@ -1,0 +1,14 @@
+C:\dev\SpaceShooter\SpaceShooter\bin\Debug\net10.0\SpaceShooter.exe
+C:\dev\SpaceShooter\SpaceShooter\bin\Debug\net10.0\SpaceShooter.deps.json
+C:\dev\SpaceShooter\SpaceShooter\bin\Debug\net10.0\SpaceShooter.runtimeconfig.json
+C:\dev\SpaceShooter\SpaceShooter\bin\Debug\net10.0\SpaceShooter.dll
+C:\dev\SpaceShooter\SpaceShooter\bin\Debug\net10.0\SpaceShooter.pdb
+C:\dev\SpaceShooter\SpaceShooter\obj\Debug\net10.0\SpaceShooter.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\SpaceShooter\SpaceShooter\obj\Debug\net10.0\SpaceShooter.AssemblyInfoInputs.cache
+C:\dev\SpaceShooter\SpaceShooter\obj\Debug\net10.0\SpaceShooter.AssemblyInfo.cs
+C:\dev\SpaceShooter\SpaceShooter\obj\Debug\net10.0\SpaceShooter.csproj.CoreCompileInputs.cache
+C:\dev\SpaceShooter\SpaceShooter\obj\Debug\net10.0\SpaceShooter.dll
+C:\dev\SpaceShooter\SpaceShooter\obj\Debug\net10.0\refint\SpaceShooter.dll
+C:\dev\SpaceShooter\SpaceShooter\obj\Debug\net10.0\SpaceShooter.pdb
+C:\dev\SpaceShooter\SpaceShooter\obj\Debug\net10.0\SpaceShooter.genruntimeconfig.cache
+C:\dev\SpaceShooter\SpaceShooter\obj\Debug\net10.0\ref\SpaceShooter.dll
