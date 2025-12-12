@@ -1,6 +1,3 @@
-using System;
-using System.Threading;
-
 namespace SpaceShooter
 {
     static class Renderer
@@ -24,6 +21,11 @@ namespace SpaceShooter
 
         public static void DrawAsteroid(GameObject a) =>
             SafeDraw(a.Position.x, a.Position.y, "☄️", ConsoleColor.DarkYellow); 
+
+        public static void DrawPowerUp(PowerUp p)
+{
+           SafeDraw(p.Position.x, p.Position.y, "💎", ConsoleColor.Green);
+}
 
         public static void DrawMissile(GameObject m) =>
             SafeDraw(m.Position.x, m.Position.y, "💥", ConsoleColor.Red);

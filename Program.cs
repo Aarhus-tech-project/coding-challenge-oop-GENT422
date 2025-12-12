@@ -1,10 +1,8 @@
-﻿using System;
-
-namespace SpaceShooter
+﻿namespace SpaceShooter
 {
     class Program
     {
-        static Difficulty StartMenu(out string name)
+        static Difficulty StartMenu(out string name) 
         {
             Console.Clear();
             Console.ForegroundColor = ConsoleColor.Cyan;
@@ -22,9 +20,9 @@ Tryk ENTER for at fortsætte
             Console.ReadLine();
 
             Console.Write("Indtast navn: ");
-#pragma warning disable CS8601 // Possible null reference assignment.
+#pragma warning disable CS8601 
             name = Console.ReadLine();
-#pragma warning restore CS8601 // Possible null reference assignment.
+#pragma warning restore CS8601 
 
             Console.WriteLine("\n1. Let\n2. Medium\n3. Svær");
 

@@ -3,15 +3,17 @@ namespace SpaceShooter
     class Missile : GameObject, ICanMove, ICanExplode
     {
         private int direction;
+
         public bool FromPlayer { get; }
-        public int Damage { get; }
+        public new int Damage { get; }   
 
         public Missile(int x, int y, int dir, bool fromPlayer, int damage)
-            : base("Missile", (x, y), 1)   // meget lille hp (kan være 1)
+            : base("Missile", (x, y), 1)
         {
             direction = dir;
             FromPlayer = fromPlayer;
-            Damage = damage;
+
+           
         }
 
         public void Move()

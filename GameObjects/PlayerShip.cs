@@ -6,8 +6,8 @@ namespace SpaceShooter
     {
         public int Score { get; private set; }
 
-        RocketEngine engine = new();
-        Laser laser = new();
+        private RocketEngine Engine = new RocketEngine();
+       private Laser laser = new Laser();
 
         public PlayerShip(string name)
             : base(name, (Console.WindowWidth / 2, Console.WindowHeight - 3), 100) { }
