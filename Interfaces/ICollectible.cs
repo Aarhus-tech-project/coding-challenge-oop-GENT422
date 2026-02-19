@@ -1,0 +1,8 @@
+namespace SpaceShooter
+{
+    
+    interface ICollectible
+    {
+        
+    }
+}
